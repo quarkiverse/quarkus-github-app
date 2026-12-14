@@ -1,4 +1,4 @@
-:quarkus-version: 4.0.0.Beta1
+:quarkus-version: 4.0.1
 :quarkus-github-app-version: 3.0.0.CR1
 
 :github-api-javadoc-root-url: https://github-api.kohsuke.org/apidocs/org/kohsuke/github
